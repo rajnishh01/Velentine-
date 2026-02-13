@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Ruchi ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#yesBtn {
+    background: #ff0033;
+    color: white;
+}
+
+#noBtn {
+    background: black;
+    color: white;
+    position: absolute;
+}
+
+#message {
+    display: none;
+    font-size: 30px;
+    color: white;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Will You Be My Valentine, Ruchi? 💖</h1>
+    <button id="yesBtn">Yes ❤️</button>
+    <button id="noBtn">No ❌</button>
+    <div id="message">I Love You Ruchi Meri Jaan ❤️😍</div>
+</div>
+
+<script>
+const yesBtn = document.getElementById("yesBtn");
+const noBtn = document.getElementById("noBtn");
+const message = document.getElementById("message");
+
+yesBtn.onclick = function() {
+    message.style.display = "block";
+}
+
+function moveButton() {
+    const x = Math.random() * (window.innerWidth - 120);
+    const y = Math.random() * (window.innerHeight - 60);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+}
+
+noBtn.onmouseover = moveButton;
+
+noBtn.onclick = function() {
+    noBtn.style.display = "none";
+    setTimeout(function() {
+        moveButton();
+        noBtn.style.display = "block";
+    }, 1000);
+}
+</script>
+
+</body>
+</html>
